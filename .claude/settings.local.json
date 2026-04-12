@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xmllint --format \"C:\\\\\\\\Users\\\\\\\\nisar\\\\\\\\OneDrive\\\\\\\\Desktop\\\\\\\\files\\\\\\\\igem\\\\\\\\simulation\\\\\\\\simu.svg\")"
+    ]
+  }
+}
